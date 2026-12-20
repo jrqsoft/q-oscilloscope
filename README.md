@@ -1,2 +1,15 @@
-# q-oscilloscope
-Dual-trace real PCM audio oscilloscope for Android by JRQ Soft (DJ Juninho Q). Inspect WAV/MP3 files up to 96 kHz / 32-bit locally with BPM sync, CH1/CH2 gain &amp; offset, trigger, scroll, single shot and step controls. Zero server uploads.
+# Q Oscilloscope — JrQSoft
+
+Dual Trace • Real PCM stereo audio oscilloscope and player for Android.
+
+Open a WAV or MP3 file and watch both channels in real time: CH1 (left) in neon green, CH2 (right) in hot pink, with per-channel gain and Y offset, BPM-synced time window, SCROLL / TRIGGER / SINGLE capture modes and step forward/back to hunt for errors frame by frame.
+
+- Free with ads (Google AdMob)
+- Remove ads: US$1/month subscription or US$4.99 one-time lifetime purchase
+- Audio is processed locally on your device. No account, no uploads.
+- Interface in Portuguese and English (EN/PT button)
+
+Privacy policy: https://jrqsoft.github.io/Q-Osciloscopio/
+
+JRQSoft • DJ Juninho Q • JrQMusic
+The DJ's software for DJs. The producer's software for producers.
