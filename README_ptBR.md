@@ -9,7 +9,8 @@ Abra um arquivo WAV ou MP3 e veja os dois canais em tempo real: CH1 (esquerdo) e
 - O áudio é processado localmente no aparelho. Sem conta, sem envio de dados.
 - Interface em português e inglês (botão EN/PT)
 
-Política de privacidade: https://jrqsoft.github.io/Q-Osciloscopio/
+Política de privacidade: https://jrqsoft.github.io/q-oscilloscope/
 
 JrQSoft • DJ Juninho Q • JrQMusic
 O software do DJ para os DJs. O software do produtor para os produtores.
+[English](README.md)

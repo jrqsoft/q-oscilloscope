@@ -9,7 +9,8 @@ Open a WAV or MP3 file and watch both channels in real time: CH1 (left) in neon 
 - Audio is processed locally on your device. No account, no uploads.
 - Interface in Portuguese and English (EN/PT button)
 
-Privacy policy: https://jrqsoft.github.io/q-osciloscopio/
+Privacy policy: https://jrqsoft.github.io/q-oscilloscope/
 
 JRQSoft • DJ Juninho Q • JrQMusic
 The DJ's software for DJs. The producer's software for producers.
+[Português](README_ptBR.md)
